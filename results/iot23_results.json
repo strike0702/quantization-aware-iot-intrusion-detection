@@ -1,0 +1,41 @@
+{
+  "dataset": "iot23",
+  "splits": {
+    "train": 622741,
+    "validation": 155686,
+    "test": 194607
+  },
+  "seq_len": 20,
+  "classes": ["PartOfAHorizontalPortScan", "C&C-HeartBeat"],
+  "pca_components": 4,
+  "pca_variance_explained": 0.9589,
+  "models": {
+    "fp32": {
+      "accuracy": 0.9994,
+      "precision": 0.9900,
+      "recall": 1.0000,
+      "f1": 1.0000,
+      "roc_auc": 0.9199,
+      "params": 76802,
+      "model_size_kb": 978.16
+    },
+    "qat": {
+      "accuracy": 0.9994,
+      "precision": 0.9995,
+      "recall": 1.0,
+      "f1": 0.9997,
+      "roc_auc": 0.9497,
+      "params": 74903,
+      "model_size_kb": 1045.00
+    }
+  },
+  "tflite": {
+    "fp32_size_kb": 315.65,
+    "int8_size_kb": 96.02,
+    "compression_ratio": 3.29,
+    "fp32_latency_ms": 0.391,
+    "int8_latency_ms": 0.193,
+    "latency_note": "Measured on Google Colab x86 CPU via TFLite interpreter (100 runs). INT8 speedup is hardware-dependent."
+  },
+  "source": "notebooks/acnn_lstm_iot23.ipynb"
+}

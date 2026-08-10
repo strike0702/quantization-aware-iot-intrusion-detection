@@ -1,0 +1,38 @@
+{
+  "dataset": "nbaiot",
+  "splits": {
+    "train": 496613,
+    "validation": 212836,
+    "test": 304051
+  },
+  "seq_len": 32,
+  "models": {
+    "fp32": {
+      "accuracy": 0.9990,
+      "precision": 0.9989,
+      "recall": 0.9992,
+      "f1": 0.9990,
+      "roc_auc": 1.0000,
+      "params": 76802,
+      "model_size_kb": 978.16
+    },
+    "qat": {
+      "accuracy": 0.9991,
+      "precision": 0.9989,
+      "recall": 0.9992,
+      "f1": 0.9991,
+      "roc_auc": 0.9998,
+      "params": 74903,
+      "model_size_kb": 1045.75
+    }
+  },
+  "tflite": {
+    "fp32_size_kb": 315.91,
+    "int8_size_kb": 96.02,
+    "compression_ratio": 3.29,
+    "fp32_latency_ms": 0.740,
+    "int8_latency_ms": 0.307,
+    "latency_note": "Measured on Google Colab x86 CPU via TFLite interpreter (100 runs). INT8 speedup is hardware-dependent."
+  },
+  "source": "notebooks/acnn_lstm_NBaIoT.ipynb"
+}

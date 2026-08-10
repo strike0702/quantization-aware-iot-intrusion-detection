@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iot-ids"
+version = "1.0.0"
+description = "Quantization-Aware IoT Intrusion Detection with ACNN-LSTM"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [{name = "Shreyan Bagchi"}]
+dependencies = [
+    "tensorflow==2.15.0",
+    "tensorflow-model-optimization==0.7.5",
+    "numpy<1.26.0",
+    "pandas>=2.0.0",
+    "scikit-learn>=1.3.0",
+    "matplotlib>=3.7.0",
+    "seaborn>=0.12.0",
+    "tqdm>=4.65.0",
+]
+
+[project.scripts]
+iot-ids-train = "iot_ids.train:main"
+iot-ids-evaluate = "iot_ids.evaluate:main"
+iot-ids-quantize = "iot_ids.quantize:main"
+iot-ids-benchmark = "iot_ids.benchmark:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
