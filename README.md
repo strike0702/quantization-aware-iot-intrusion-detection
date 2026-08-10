@@ -80,7 +80,7 @@ Full details: [docs/03-quantization.md](docs/03-quantization.md)
 
 ```bash
 # Clone and install
-git clone <repo-url> && cd quantization-aware-iot-intrusion-detection
+git clone https://github.com/strike0702/quantization-aware-iot-intrusion-detection.git && cd quantization-aware-iot-intrusion-detection
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt && pip install -e .
 

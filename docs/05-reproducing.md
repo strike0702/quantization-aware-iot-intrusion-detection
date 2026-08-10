@@ -11,7 +11,7 @@ This guide walks through training, evaluating, quantizing, and benchmarking the 
 ## Setup
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/strike0702/quantization-aware-iot-intrusion-detection.git
 cd quantization-aware-iot-intrusion-detection
 
 python -m venv .venv
